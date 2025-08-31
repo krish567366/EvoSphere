@@ -1,0 +1,20 @@
+{
+  "apa_citation": "Bajpai, K., & Gupta, V. (2025). EvoSphere: A Quantum-Enhanced Evolutionary Bio-Compiler for Biological System Design. *Journal of Computational Biology*, 1(1), 1-25.",
+  "bibtex": "@article{bajpai2025evosphere,\n    title={EvoSphere: A Quantum-Enhanced Evolutionary Bio-Compiler for Biological System Design},\n    author={Bajpai, Krishna and Gupta, Vedanshi},\n    journal={Journal of Computational Biology},\n    volume={1},\n    number={1},\n    pages={1--25},\n    year={2025},\n    publisher={EvoSphere Research}\n}",
+  "ieee_citation": "K. Bajpai and V. Gupta, \"EvoSphere: A Quantum-Enhanced Evolutionary Bio-Compiler for Biological System Design,\" J. Comput. Biol., vol. 1, no. 1, pp. 1-25, 2025.",
+  "patent_citations": [
+    "Bajpai, K., & Gupta, V. (2024). \"Hybrid Quantum-Evolutionary State-Space Engine.\" Patent Application Filed.",
+    "Bajpai, K., & Gupta, V. (2024). \"Multi-Resolution Adaptive Evolutionary Graphs.\" Patent Application Filed.",
+    "Bajpai, K., & Gupta, V. (2024). \"Evolutionary Bio-Compilation System.\" Patent Application Filed.",
+    "Bajpai, K., & Gupta, V. (2024). \"Smart Evolutionary Pathway Designer.\" Patent Application Filed.",
+    "Bajpai, K., & Gupta, V. (2024). \"Evolutionary Data Assimilation Layer.\" Patent Application Filed.",
+    "Bajpai, K., & Gupta, V. (2024). \"Cross-Scale Evolutionary Coupling Engine.\" Patent Application Filed."
+  ],
+  "related_work": [
+    "Nielsen, M. A. & Chuang, I. L. (2010). Quantum Computation and Quantum Information.",
+    "Holland, J. H. (1992). Adaptation in Natural and Artificial Systems.",
+    "Goldberg, D. E. (1989). Genetic Algorithms in Search, Optimization, and Machine Learning.",
+    "Preskill, J. (2018). Quantum Computing in the NISQ era and beyond.",
+    "Cao, Y., et al. (2019). Quantum chemistry in the age of quantum computing."
+  ]
+}

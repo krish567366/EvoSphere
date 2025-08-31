@@ -1,0 +1,24 @@
+{
+  "target_sequences": [
+    "ATGCGTACGCGTACGCGT",
+    "GCTAGCTAGCTAGCTAG",
+    "TTAACCGGTTAACCGG"
+  ],
+  "target_fitness": [0.85, 0.90, 0.75],
+  "evolution_steps": 500,
+  "population_size": 50,
+  "mutation_rate": 0.015,
+  "use_quantum": true,
+  "use_graph": true,
+  "compile_code": true,
+  "bio_code": "evolve protein_stability optimization targeting hydrophobicity maximization",
+  "design_pathway": true,
+  "pathway_type": "metabolic",
+  "target_efficiency": 0.8,
+  "assimilate_data": true,
+  "cross_scale_coupling": true,
+  "coupling_scales": ["molecular", "organismal", "population"],
+  "save_trajectory": true,
+  "description": "Complete EvoSphere demonstration with all six patent innovations",
+  "experiment_name": "comprehensive_evolution_demo"
+}

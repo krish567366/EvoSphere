@@ -1,0 +1,18 @@
+{
+  "initialization_time": 1756623979.911143,
+  "components_enabled": {
+    "core": true,
+    "quantum": false,
+    "graph": false,
+    "compiler": false,
+    "designer": false,
+    "assimilation": false,
+    "coupling": false
+  },
+  "component_results": {
+    "core": {
+      "status": "initialized",
+      "version": "1.0.0"
+    }
+  }
+}
